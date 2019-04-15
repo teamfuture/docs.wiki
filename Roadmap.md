@@ -3,7 +3,6 @@ TODO:
 * Adaptor (the entry point of the network to the application)
 * Basic request handling (aboe the adaptor layer)
 * Cookies
-* 
 * Direct actions
 * Resource request handling
 * Templates (really includes KVC/associations/bindings)
