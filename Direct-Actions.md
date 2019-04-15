@@ -8,7 +8,8 @@ For example, a direct action that might return the string "Hello" to the user wo
 
 `
 public NGActionResults myAction() {
-  NGResponse response = new NGResponse();
-  response.setContent( "Hello" );
-  return response;
+    NGResponse response = new NGResponse();
+    response.setContent( "Hello" );
+    return response;
+}
 `
